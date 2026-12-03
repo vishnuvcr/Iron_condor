@@ -1,6 +1,6 @@
 {
   "version": "v2",
-  "generated_utc": "2026-12-02T09:38:57.423184+00:00",
+  "generated_utc": "2026-12-03T13:50:42.220044+00:00",
   "prospective_only": true,
   "oos_trades_excluded": true,
   "trades": [
@@ -657,6 +657,66 @@
         "max_expiry_loss_total": 4693.0,
         "take_profit_debit": 10.319999999999999,
         "stop_loss_debit": 64.49999999999999,
+        "capital": 100000.0,
+        "execution_note": "Reference prices are EOD observations. This call is a paper-research instruction, not a guaranteed executable fill."
+      },
+      "entry_observation": null,
+      "outcome": null,
+      "paper_status": "PENDING_ENTRY"
+    },
+    {
+      "signal_id": "IC-V2-20261203-20261208-25400-26200",
+      "version": "v2",
+      "call_snapshot": {
+        "status": "PENDING_ENTRY",
+        "signal_id": "IC-V2-20261203-20261208-25400-26200",
+        "strategy": "Iron Condor V2",
+        "generated_utc": "2026-12-03T13:50:40.328653+00:00",
+        "signal_date": "2026-12-03",
+        "planned_entry_date": null,
+        "expiry": "2026-12-08",
+        "dte_at_signal": 5,
+        "nifty_reference": 25789.3,
+        "entry_rule": "Thursday close signal; observe next-session EOD reference entry and accept only if effective credit meets the trained minimum-credit filter.",
+        "entry_condition": "Next-session EOD effective credit >= 10.00 points after 0.50-point/leg modeled slippage.",
+        "distance_pct": 0.015,
+        "wing_width_points": 100,
+        "take_profit_credit_pct": 0.6,
+        "stop_loss_credit_multiple": 1.5,
+        "minimum_credit_points": 10.0,
+        "configured_slippage_per_leg": 0.5,
+        "legs": {
+          "put_long": {
+            "strike": 25300.0,
+            "type": "PE",
+            "reference_eod_premium": 41.15
+          },
+          "put_short": {
+            "strike": 25400.0,
+            "type": "PE",
+            "reference_eod_premium": 61.0
+          },
+          "call_short": {
+            "strike": 26200.0,
+            "type": "CE",
+            "reference_eod_premium": 26.7
+          },
+          "call_long": {
+            "strike": 26300.0,
+            "type": "CE",
+            "reference_eod_premium": 16.95
+          }
+        },
+        "reference_credit_points": 29.600000000000005,
+        "effective_credit_if_same_reference": 27.600000000000005,
+        "breakeven_lower": 25370.4,
+        "breakeven_upper": 26229.6,
+        "lot_size": 65,
+        "suggested_paper_lots": 1,
+        "max_expiry_loss_points": 70.39999999999999,
+        "max_expiry_loss_total": 4575.999999999999,
+        "take_profit_debit": 11.040000000000003,
+        "stop_loss_debit": 69.00000000000001,
         "capital": 100000.0,
         "execution_note": "Reference prices are EOD observations. This call is a paper-research instruction, not a guaranteed executable fill."
       },
