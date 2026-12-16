@@ -1,6 +1,6 @@
 {
   "version": "v1",
-  "generated_utc": "2026-12-08T22:45:16.712208+00:00",
+  "generated_utc": "2026-12-16T05:21:16.014735+00:00",
   "prospective_only": true,
   "oos_trades_excluded": true,
   "trades": [
@@ -592,6 +592,72 @@
         "configured_slippage_per_leg": 0.5,
         "capital": 100000.0,
         "capital_remaining_after_max_loss_reference": 89177.5,
+        "execution_note": "EOD premiums are reference values, not guaranteed fills. Record actual fills, timestamp, and broker contract-note costs in the paper ledger."
+      },
+      "entry_observation": null,
+      "outcome": null,
+      "paper_status": "PENDING_ENTRY"
+    },
+    {
+      "signal_id": "IC-20261215-20261222-25700-26400",
+      "version": "v1",
+      "call_snapshot": {
+        "status": "PENDING_ENTRY",
+        "signal_id": "IC-20261215-20261222-25700-26400",
+        "generated_utc": "2026-12-16T05:19:14.306918+00:00",
+        "signal_date": "2026-12-15",
+        "planned_entry_date": null,
+        "expiry": "2026-12-22",
+        "dte_at_signal": 7,
+        "nifty_reference": 26025.6,
+        "strategy": "Success V1 delayed-entry NIFTY weekly iron condor",
+        "entry_rule": "Signal after Tuesday close; paper entry on next eligible NSE session",
+        "distance_pct": 0.0125,
+        "wing_width_points": 250,
+        "take_profit_credit_pct": 0.4,
+        "stop_loss_credit_multiple": 1.0,
+        "legs": {
+          "put_long": {
+            "strike": 25450.0,
+            "type": "PE",
+            "reference_eod_premium": 33.05
+          },
+          "put_short": {
+            "strike": 25700.0,
+            "type": "PE",
+            "reference_eod_premium": 79.3
+          },
+          "call_short": {
+            "strike": 26400.0,
+            "type": "CE",
+            "reference_eod_premium": 50.1
+          },
+          "call_long": {
+            "strike": 26650.0,
+            "type": "CE",
+            "reference_eod_premium": 18.3
+          }
+        },
+        "reference_credit_points": 78.05000000000001,
+        "reference_credit_value_per_lot": 5073.250000000001,
+        "effective_credit_after_configured_slippage": 76.05000000000001,
+        "breakeven_lower": 25621.95,
+        "breakeven_upper": 26478.05,
+        "lot_size": 65,
+        "suggested_paper_lots": 1,
+        "premium_cash_per_lot": 5073.250000000001,
+        "premium_cash_total": 5073.250000000001,
+        "max_expiry_loss_points": 171.95,
+        "max_expiry_loss_per_lot": 11176.75,
+        "max_expiry_loss_total": 11176.75,
+        "take_profit_debit": 46.830000000000005,
+        "stop_loss_debit": 156.10000000000002,
+        "target_pnl_total_reference": 1913.0665929500003,
+        "stop_pnl_total_reference": -5189.483407050001,
+        "modeled_round_trip_cost_reference": 116.23340705000001,
+        "configured_slippage_per_leg": 0.5,
+        "capital": 100000.0,
+        "capital_remaining_after_max_loss_reference": 88823.25,
         "execution_note": "EOD premiums are reference values, not guaranteed fills. Record actual fills, timestamp, and broker contract-note costs in the paper ledger."
       },
       "entry_observation": null,
