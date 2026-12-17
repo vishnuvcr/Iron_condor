@@ -1,13 +1,13 @@
 {
   "status": "PENDING_ENTRY",
-  "signal_id": "IC-V2-20261210-20261215-25450-26250",
+  "signal_id": "IC-V2-20261217-20261222-25300-26100",
   "strategy": "Iron Condor V2",
-  "generated_utc": "2026-12-11T04:45:43.028102+00:00",
-  "signal_date": "2026-12-10",
+  "generated_utc": "2026-12-17T17:26:38.190933+00:00",
+  "signal_date": "2026-12-17",
   "planned_entry_date": null,
-  "expiry": "2026-12-15",
+  "expiry": "2026-12-22",
   "dte_at_signal": 5,
-  "nifty_reference": 25840.8,
+  "nifty_reference": 25706.5,
   "entry_rule": "Thursday close signal; observe next-session EOD reference entry and accept only if effective credit meets the trained minimum-credit filter.",
   "entry_condition": "Next-session EOD effective credit >= 10.00 points after 0.50-point/leg modeled slippage.",
   "distance_pct": 0.015,
@@ -18,36 +18,36 @@
   "configured_slippage_per_leg": 0.5,
   "legs": {
     "put_long": {
-      "strike": 25350.0,
+      "strike": 25200.0,
       "type": "PE",
-      "reference_eod_premium": 30.05
+      "reference_eod_premium": 17.75
     },
     "put_short": {
-      "strike": 25450.0,
+      "strike": 25300.0,
       "type": "PE",
-      "reference_eod_premium": 47.8
+      "reference_eod_premium": 28.95
     },
     "call_short": {
-      "strike": 26250.0,
+      "strike": 26100.0,
       "type": "CE",
-      "reference_eod_premium": 24.9
+      "reference_eod_premium": 25.35
     },
     "call_long": {
-      "strike": 26350.0,
+      "strike": 26200.0,
       "type": "CE",
-      "reference_eod_premium": 15.75
+      "reference_eod_premium": 15.7
     }
   },
-  "reference_credit_points": 26.89999999999999,
-  "effective_credit_if_same_reference": 24.89999999999999,
-  "breakeven_lower": 25423.1,
-  "breakeven_upper": 26276.9,
+  "reference_credit_points": 20.849999999999998,
+  "effective_credit_if_same_reference": 18.849999999999998,
+  "breakeven_lower": 25279.15,
+  "breakeven_upper": 26120.85,
   "lot_size": 65,
   "suggested_paper_lots": 1,
-  "max_expiry_loss_points": 73.10000000000001,
-  "max_expiry_loss_total": 4751.500000000001,
-  "take_profit_debit": 9.959999999999997,
-  "stop_loss_debit": 62.24999999999998,
+  "max_expiry_loss_points": 79.15,
+  "max_expiry_loss_total": 5144.75,
+  "take_profit_debit": 7.539999999999999,
+  "stop_loss_debit": 47.12499999999999,
   "capital": 100000.0,
   "execution_note": "Reference prices are EOD observations. This call is a paper-research instruction, not a guaranteed executable fill."
 }
