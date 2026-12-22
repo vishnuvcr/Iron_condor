@@ -1,29 +1,29 @@
 # NIFTY Iron Condor — PENDING_ENTRY
 
-Generated: 2026-12-16T05:19:14.306918+00:00
+Generated: 2026-12-22T18:17:24.715829+00:00
 
-**Signal ID:** `IC-20261215-20261222-25700-26400`
-**Signal session:** 2026-12-15
+**Signal ID:** `IC-20261222-20261229-25150-25850`
+**Signal session:** 2026-12-22
 **Planned paper entry:** None
-**Expiry:** 2026-12-22 (7 DTE)
-**NIFTY reference:** 26025.60
+**Expiry:** 2026-12-29 (7 DTE)
+**NIFTY reference:** 25499.90
 
 ## Spread
-- put_long: **25450 PE**, reference premium 33.05
-- put_short: **25700 PE**, reference premium 79.30
-- call_short: **26400 CE**, reference premium 50.10
-- call_long: **26650 CE**, reference premium 18.30
-- Credit: **78.05 points**
-- Breakevens: **25621.95 / 26478.05**
+- put_long: **24900 PE**, reference premium 15.20
+- put_short: **25150 PE**, reference premium 42.25
+- call_short: **25850 CE**, reference premium 34.45
+- call_long: **26100 CE**, reference premium 10.70
+- Credit: **50.80 points**
+- Breakevens: **25099.20 / 25900.80**
 - Lot size: **65**
 - Suggested paper lots: **1**
-- Premium received (reference): **₹5,073.25**
-- Maximum expiry loss (reference): **₹11,176.75**
-- Target debit: **46.83**
-- Stop debit: **156.10**
-- Target P&L (reference): **₹1,913.07**
-- Stop P&L (reference): **₹-5,189.48**
-- Modeled costs: **₹116.23**
+- Premium received (reference): **₹3,302.00**
+- Maximum expiry loss (reference): **₹12,948.00**
+- Target debit: **30.48**
+- Stop debit: **101.60**
+- Target P&L (reference): **₹1,214.01**
+- Stop P&L (reference): **₹-3,408.79**
+- Modeled costs: **₹106.79**
 
 ## Execution
 Configured slippage stress: **₹0.50/leg**
