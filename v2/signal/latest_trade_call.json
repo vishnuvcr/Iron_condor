@@ -2,7 +2,7 @@
   "status": "PENDING_ENTRY",
   "signal_id": "IC-V2-20261224-20261229-24900-25700",
   "strategy": "Iron Condor V2",
-  "generated_utc": "2026-12-24T18:01:38.329835+00:00",
+  "generated_utc": "2026-12-25T18:01:31.882526+00:00",
   "signal_date": "2026-12-24",
   "planned_entry_date": null,
   "expiry": "2026-12-29",
